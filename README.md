@@ -32,9 +32,10 @@ Tenho interesse em criar sistemas que sejam não apenas visualmente organizados,
 ### Back-end
 
 - Node.js
+- Next.js
 - Express
 - APIs REST
-- Autenticação com JWT
+- Docker
 
 ### Banco de Dados
 
@@ -48,7 +49,6 @@ Tenho interesse em criar sistemas que sejam não apenas visualmente organizados,
 - Integração com APIs
 - Suporte técnico
 - Infraestrutura de TI
-- Lógica de programação
 - Organização de sistemas
 
 ---
